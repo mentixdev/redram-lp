@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado! | Redram Brindes Corporativos</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .thankyou-page {
+            min-height: calc(100vh - 88px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, var(--gray-100) 0%, var(--white) 100%);
+        }
+
+        .thankyou-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+            padding: 56px 48px;
+            max-width: 620px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .thankyou-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 28px;
+            box-shadow: 0 8px 24px rgba(34,197,94,0.3);
+        }
+
+        .thankyou-card h1 {
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin-bottom: 16px;
+            color: var(--dark);
+        }
+
+        .thankyou-card > p {
+            font-size: 1.1rem;
+            color: var(--gray-700);
+            margin-bottom: 36px;
+            line-height: 1.7;
+        }
+
+        .thankyou-steps {
+            background: var(--gray-100);
+            border-radius: var(--radius-md);
+            padding: 28px 24px;
+            margin-bottom: 36px;
+            text-align: left;
+        }
+
+        .thankyou-steps h3 {
+            font-size: 1rem;
+            color: var(--purple);
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .thankyou-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .thankyou-step:last-child {
+            margin-bottom: 0;
+        }
+
+        .thankyou-step-num {
+            width: 28px;
+            height: 28px;
+            min-width: 28px;
+            background: var(--red);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .thankyou-step-text {
+            font-size: 0.95rem;
+            color: var(--gray-700);
+            padding-top: 3px;
+            line-height: 1.5;
+        }
+
+        .thankyou-actions {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .thankyou-actions .btn {
+            min-width: 180px;
+        }
+
+        @media (max-width: 600px) {
+            .thankyou-card {
+                padding: 36px 24px;
+            }
+
+            .thankyou-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .thankyou-actions .btn {
+                width: 100%;
+                min-width: unset;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="https://redrambrindes.com.br/wp-content/uploads/2025/06/redram-logo-1.png" alt="Redram Brindes Corporativos" class="logo-img">
+            </a>
+        </div>
+    </header>
+
+    <!-- Thank You Content -->
+    <main class="thankyou-page">
+        <div class="thankyou-card">
+
+            <div class="thankyou-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#fff" width="40" height="40" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                </svg>
+            </div>
+
+            <h1>Solicitação Enviada com Sucesso!</h1>
+            <p>Recebemos seu pedido de orçamento e nossa equipe já está preparando a melhor proposta para a sua empresa. Fique de olho no seu e-mail!</p>
+
+            <div class="thankyou-steps">
+                <h3>O que acontece agora?</h3>
+                <div class="thankyou-step">
+                    <div class="thankyou-step-num">1</div>
+                    <div class="thankyou-step-text"><strong>Em até 24h úteis</strong> nossa equipe analisará seu pedido e preparará uma proposta personalizada.</div>
+                </div>
+                <div class="thankyou-step">
+                    <div class="thankyou-step-num">2</div>
+                    <div class="thankyou-step-text">Você receberá a proposta com <strong>opções de produtos e preços</strong> no e-mail informado.</div>
+                </div>
+                <div class="thankyou-step">
+                    <div class="thankyou-step-num">3</div>
+                    <div class="thankyou-step-text">Após aprovação, enviaremos a <strong>prova virtual gratuita</strong> com sua marca aplicada no produto.</div>
+                </div>
+            </div>
+
+            <div class="thankyou-actions">
+                <a href="index.html" class="btn btn-primary">← Voltar ao início</a>
+                <a href="https://wa.me/555138401075?text=Ol%C3%A1!%20Acabei%20de%20solicitar%20um%20or%C3%A7amento%20pelo%20site%20e%20gostaria%20de%20agilizar%20o%20atendimento." class="btn btn-outline-whatsapp" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16.004c0 3.5 1.129 6.742 3.047 9.379L1.054 31.27l6.1-1.953A15.9 15.9 0 0016.004 32C24.826 32 32 24.826 32 16.004S24.826 0 16.004 0zm9.32 22.598c-.39 1.1-1.932 2.012-3.168 2.278-.847.18-1.953.324-5.676-1.22-4.762-1.974-7.826-6.82-8.064-7.136-.23-.316-1.932-2.574-1.932-4.91s1.222-3.48 1.656-3.958c.434-.478.95-.598 1.266-.598.316 0 .632.004.906.016.292.014.682-.11 1.066.814.39.95 1.332 3.246 1.448 3.48.118.236.196.512.04.828-.158.316-.236.512-.474.79-.236.278-.498.62-.71.832-.238.236-.484.494-.208.968.278.478 1.232 2.032 2.646 3.292 1.818 1.622 3.35 2.124 3.828 2.362.478.236.758.196 1.036-.118.278-.316 1.188-1.382 1.504-1.858.316-.478.632-.394 1.066-.236.434.158 2.77 1.306 3.246 1.544.478.236.794.356.912.554.116.196.116 1.14-.274 2.24z"/></svg>
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom" style="background: var(--dark);">
+        <div class="container">
+            <p>&copy; 2026 Redram Brindes Corporativos. Todos os direitos reservados.</p>
+        </div>
+    </div>
+
+</body>
+</html>
